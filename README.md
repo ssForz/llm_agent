@@ -41,6 +41,10 @@ docker compose run --rm agent
 ### Трейсы Langfuse
 ![Трейсы](images/image.png)
 
+Выбор инструмента:    
+![Выбор инструмента 1](images/tool-selection.png)
+![Выбор инструмента 2](images/tool-selection-1.png)
+![Выбор инструмента 3](images/tool-selection-2.png)
 ### История диалога в SQLite
 
 База сохраняется в `data/checkpoints.sqlite`.
