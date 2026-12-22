@@ -1,0 +1,10 @@
+services:
+  agent:
+    build: .
+    env_file: .env
+    environment:
+      AGENT_DB_PATH: /app/data/checkpoints.sqlite
+    volumes:
+      - ./data:/app/data
+    stdin_open: true
+    tty: true
