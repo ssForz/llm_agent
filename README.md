@@ -25,7 +25,7 @@ py -3.12 -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe -m agent
 ```
-![Диалог](image-2.png)
+![Диалог](images/image-2.png)
 
 Запуск в Docker
 
@@ -39,10 +39,10 @@ docker compose run --rm agent
 Для демонстрации сделан ноутбук agent_demo.ipynb
 
 ### Трейсы Langfuse
-![Трейсы](image.png)
+![Трейсы](images/image.png)
 
 ### История диалога в SQLite
 
 База сохраняется в `data/checkpoints.sqlite`.
-![Checkpoints](image-1.png)
+![Checkpoints](images/image-1.png)
 
